@@ -24,5 +24,5 @@ fn main() {
         res.compile().expect("resource compiles");
     }
     println!("cargo:rerun-if-changed=assets/zefir.ico");
-    println!("cargo:rerun-if-changed=build.rs");
+    println!("cargo:rerun-if-changed=tools/build.rs");
 }

@@ -2,6 +2,7 @@
 name = "zefir"
 version = "0.1.0"
 edition = "2024"
+build = "tools/build.rs"
 
 [dependencies]
 eframe = { version = "0.38.0", default-features = false, features = ["glow", "default_fonts"] }
